@@ -10,4 +10,4 @@ At the end of the presentation, there are some configuration examples from the r
 
 [Pdf](https://drive.google.com/open?id=0B9fG_zHqc7V-WllKOGdiTUJCdkk&authuser=0)
 
-The slides are partially based on [Dr. Rainer Heissner's presentation](http://www.hessmer.org/blog/wp-content/uploads/2011/06/2d_Navigation_ROS.pdf)
+> The slides are partially based on [Dr. Rainer Heissner's presentation](http://www.hessmer.org/blog/wp-content/uploads/2011/06/2d_Navigation_ROS.pdf)
